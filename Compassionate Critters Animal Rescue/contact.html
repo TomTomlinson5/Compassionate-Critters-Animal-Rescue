@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <!-- Meta tags for character set and viewport -->
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <!-- Link to external stylesheets -->
+    <link rel="stylesheet" href="css/styles.css">
+
+    <!-- Page title, Bootstrap CSS link -->
+    <title>Contact Form</title>
+    <link rel="stylesheet" href="https://stackpath.bootstrapcdn.com/bootstrap/4.3.1/css/bootstrap.min.css">
+</head>
+<body>
+    <!-- Header Section -->
+    <header>
+        <div class="container">
+            <!-- Logo and title in the header -->
+            <div class="row align-items-center">
+                <div class="col-sm-6 text-center">
+                    <h1>Contact Us</h1>
+                </div>
+                <div class="col-sm-6 text-right">
+                    <img src="img/Logo.jpg" alt="Logo" class="logo">
+                </div>
+            </div>
+        </div>
+    </header>
+    
+    <!-- Navigation Bar -->
+    <nav>
+        <div class="nav-container">
+            <!-- Navigation links -->
+            <ul>
+                <li><a href="index.html">Home Page</a></li>
+                <li><a href="about.html">About Us</a></li>
+                <li><a href="adoptionpromotion.html">Adoption Promotion</a></li>
+                <li><a href="news&events.html">News and Events</a></li>
+                <li><a href="contact.html">Contact Us</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Container for the form -->
+    <div class="container mt-5">
+        <!-- Form with individual form groups for each field -->
+        <form id="myForm">
+            <!-- First Name -->
+            <div class="form-group">
+                <label for="firstName">First Name</label>
+                <input type="text" class="form-control" id="firstName">
+                <!-- Validation feedback for the First Name field -->
+                <div class="invalid-feedback">Please enter your first name.</div>
+            </div>
+
+            <!-- Surname -->
+            <div class="form-group">
+                <label for="surname">Surname</label>
+                <input type="text" class="form-control" id="surname">
+                <!-- Validation feedback for the Surname field -->
+                <div class="invalid-feedback">Please enter your surname.</div>
+            </div>
+
+            <!-- Email -->
+            <div class="form-group">
+                <label for="email">Email</label>
+                <input type="email" class="form-control" id="email">
+                <!-- Validation feedback for the Email field -->
+                <div class="invalid-feedback">Please enter a valid email address.</div>
+            </div>
+
+            <!-- Subject -->
+            <div class="form-group">
+                <label for="subject">Subject</label>
+                <input type="text" class="form-control" id="subject">
+                <!-- Validation feedback for the Subject field -->
+                <div class="invalid-feedback">Please enter a subject.</div>
+            </div>
+
+            <!-- Opt-in Newsletter Checkbox -->
+            <div class="form-group form-check">
+                <input type="checkbox" class="form-check-input" id="newsletter">
+                <label class="form-check-label" for="newsletter">Subscribe to Newsletter</label>
+            </div>
+
+            <!-- Submit Button -->
+            <button type="button" class="btn btn-primary" onclick="validateForm()">Submit</button>
+        </form>
+    </div>
+
+    <!-- Footer Section -->
+    <footer>
+        <div class="footer-container">
+            <div class="text-center">
+                <!-- Contact Information -->
+                <h5>Contact Information</h5>
+                <p>Telephone number - 020 7123 4567 </p>
+                <p>Email Address - CompassionateCritters@gmail.com</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Include jQuery, Popper.js, and Bootstrap JS -->
+    <script src="https://code.jquery.com/jquery-3.3.1.slim.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/popper.js/1.14.7/umd/popper.min.js"></script>
+    <script src="https://stackpath.bootstrapcdn.com/bootstrap/4.3.1/js/bootstrap.min.js"></script>
+    <!-- Include custom JavaScript file -->
+    <script src="js/fscript.js"></script>
+</body>
+</html>

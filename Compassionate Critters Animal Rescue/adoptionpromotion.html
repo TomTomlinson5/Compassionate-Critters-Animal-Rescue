@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <!-- Meta tags for character set and viewport -->
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <!-- Link to external stylesheets -->
+    <link rel="stylesheet" href="css/styles.css">
+    
+    <!-- Page title and Bootstrap CSS link -->
+    <title>Adoption Promotion</title>
+    <link rel="stylesheet" href="https://stackpath.bootstrapcdn.com/bootstrap/4.3.1/css/bootstrap.min.css">
+</head>
+<body>
+    <!-- Header Section -->
+    <header>
+        <div class="container">
+            <!-- Logo and title in the header -->
+            <div class="row align-items-center">
+                <div class="col-sm-6 text-center">
+                    <h1>Adoption Promotion</h1>
+                </div>
+                <div class="col-sm-6 text-end"> <!-- Use "text-end" to align text to the end (right) -->
+                    <img src="img/Logo.jpg" alt="Logo" class="logo">
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- Navigation Bar -->
+    <nav>
+        <div class="nav-container">
+            <!-- Navigation links -->
+            <ul>
+                <li><a href="index.html">Home Page</a></li>
+                <li><a href="about.html">About Us</a></li>
+                <li><a href="adoptionpromotion.html">Adoption Promotion</a></li>
+                <li><a href="news&events.html">News and Events</a></li>
+                <li><a href="contact.html">Contact Us</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <div class="container mt-5">
+        <div class="row mb-3">
+            <!-- Filter by category dropdown -->
+            <label for="categoryFilter" class="col-sm-2 col-form-label">Filter by Category</label>
+            <div class="col-sm-10">
+                <select class="form-select" id="categoryFilter">
+                    <option value="all">All Categories</option>
+                    <!-- Add options dynamically using JavaScript -->
+                </select>
+            </div>
+        </div>
+        <div class="row" id="productGallery"></div>
+    </div>
+
+    <div class="text-center">
+        <h2>Adoption Form</h2>
+    </div>
+
+    <!-- Adoption Form -->
+    <form id="adoptionForm" onsubmit="return validateForm()">
+        <div class="mb-3">
+            <label for="animalName" class="form-label">Animal Name</label>
+            <input type="text" class="form-control" id="animalName" placeholder="Enter the name of the animal" required>
+        </div>
+
+        <!-- Dropdown for animal type -->
+        <div class="mb-3">
+            <label for="animalType" class="form-label">Type of animal</label>
+            <select class="form-select" id="animalType" required>
+                <option value="" selected disabled>Select an animal</option>
+                <option value="dog">Dog</option>
+                <option value="cat">Cat</option>
+                <option value="rabbit">Rabbit</option>
+                <option value="mouse">Mouse</option>
+            </select>
+        </div>
+
+        <!-- Applicant details -->
+        <div class="mb-3">
+            <label for="applicantName" class="form-label">Your Full Name</label>
+            <input type="text" class="form-control" id="applicantName" placeholder="Enter your full name" required>
+        </div>
+
+        <div class="mb-3">
+            <label for="phoneNumber" class="form-label">Phone Number</label>
+            <input type="text" class="form-control" id="phoneNumber" placeholder="Enter your phone number" required>
+        </div>
+
+        <div class="mb-3">
+            <label for="applicantEmail" class="form-label">Email Address</label>
+            <input type="email" class="form-control" id="applicantEmail" placeholder="Enter your email" required>
+            <small id="emailHelp" class="form-text text-muted">We'll never share your email with anyone else.</small>
+        </div>
+
+        <!-- Adoption reason text area -->
+        <div class="mb-3">
+            <label for="adoptionReason" class="form-label">Reason for Adoption</label>
+            <textarea class="form-control" id="adoptionReason" rows="3" placeholder="Tell us why you want to adopt" required></textarea>
+        </div>
+
+        <!-- Checkbox for terms agreement -->
+        <div class="form-check">
+            <input type="checkbox" class="form-check-input" id="termsAgreement" required>
+            <label class="form-check-label" for="termsAgreement">I agree to the <a href="#">terms and conditions</a></label>
+        </div>
+
+        <!-- Submission button -->
+        <button type="submit" class="btn btn-primary mt-3">Submit Adoption Request</button>
+
+        <!-- Success message -->
+        <div id="successMessage" class="mt-3" style="display: none;">
+            <p class="alert alert-success">Form submitted successfully! Thank you for your adoption request.</p>
+        </div>
+    </form>
+
+    <!-- Footer Section -->
+    <footer>
+        <div class="footer-container">
+            <div class="text-center">
+                <!-- Copyright information -->
+                <p>&copy; 2024 Compassionate Critters Animal Rescue.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Bootstrap CSS and custom JavaScript file -->
+    <script src="https://stackpath.bootstrapcdn.com/bootstrap/4.3.1/css/bootstrap.min.css"></script>
+    <script src="js/script.js"></script>
+</body>
+</html>

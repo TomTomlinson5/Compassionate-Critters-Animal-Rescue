@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <!-- Meta tags for character set and viewport -->
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <!-- Link to external stylesheets -->
+    <link rel="stylesheet" href="css/styles.css">
+
+    <!-- Page title, Bootstrap CSS link, and JavaScript script link -->
+    <title>News and Events</title>
+    <link rel="stylesheet" href="https://stackpath.bootstrapcdn.com/bootstrap/4.3.1/css/bootstrap.min.css">
+    <script src="js/script.js"></script>
+</head>
+
+<body>
+    <!-- Header Section -->
+    <header>
+        <div class="container">
+            <!-- Logo and title in the header -->
+            <div class="row align-items-center">
+                <div class="col-sm-6 text-center">
+                    <h1>News and Events</h1>
+                </div>
+                <div class="col-sm-6 text-right">
+                    <img src="img/Logo.jpg" alt="Logo" class="logo">
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- Navigation Bar -->
+    <nav>
+        <div class="nav-container">
+            <!-- Navigation links -->
+            <ul>
+                <li><a href="index.html">Home Page</a></li>
+                <li><a href="about.html">About Us</a></li>
+                <li><a href="adoptionpromotion.html">Adoption Promotion</a></li>
+                <li><a href="news&events.html">News and Events</a></li>
+                <li><a href="contact.html">Contact Us</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Main Content Section (Cards) -->
+    <div class="product-container">    
+        <!-- Card 1 -->
+        <div class="product-card">
+            <img src="img/image2.jpg" alt="Event 1">
+            <h3>Sponsored Dog Walk - 12th April 2024</h3>
+            <p>Embark on a heartwarming journey with your furry friends at our sponsored dog walk. Lace up those walking shoes, leash up your pups, and join us as we 
+                stride together to raise awareness and funds, making a paw-sitive impact on the lives of animals in our community.</p>
+            <button onclick="showPopup('Sponsored Dog Walk', 'Join us for an uplifting day of wagging tails and paw prints at our sponsored dog walk, where four-legged companions and their human friends come together to stride for a cause, promoting animal welfare and supporting our furry friends in need.')">View Details</button>
+        </div>
+
+        <!-- Card 2 -->
+        <div class="product-card">
+            <img src="img/image5.jpg" alt="Event 2">
+            <h3>Bark in the Park Fundraiser - 5th February 2024</h3>
+            <p>Join us for a fun-filled day at our 'Bark in the Park' fundraiser event, where we celebrate the joy of companionship and raise funds for rescuing animals in need.</p>
+            <button onclick="showPopup('Bark in the Park Fundraiser', 'A day filled with canine capers and wagging tails to support our furry friends.')">View Details</button>
+        </div>
+
+        <!-- Card 3 -->
+        <div class="product-card">
+            <img src="img/image6.jpg" alt="Event 3">
+            <h3>Paws for a Cause Adoption Day - 21st February 2024</h3>
+            <p>Find your perfect furry companion at our 'Paws for a Cause' Adoption Day. Join us in giving animals a second chance at a loving forever home.</p>
+            <button onclick="showPopup('Paws for a Cause Adoption Day', 'Discover your new best friend and make a difference in an animals life.')">View Details</button>
+        </div>
+
+        <!-- Card 4 -->
+        <div class="product-card">
+            <img src="img/image7.jpg" alt="Event 4">
+            <h3>Strut for Strays Charity Walk - 17th March 2024</h3>
+            <p>Take a stride for a cause at our 'Strut for Strays' Charity Walk. Help us raise awareness and funds for rescuing and caring for stray animals in our community.</p>
+            <button onclick="showPopup('Strut for Strays Charity Walk', 'A walk that makes a difference in the lives of stray animals. Join us in creating a brighter future for them.')">View Details</button>
+        </div>
+
+        <!-- Card 5 -->
+        <div class="product-card">
+            <img src="img/image8.jpg" alt="Event 5">
+            <h3>Whiskers & Woofs Gala - 30th April 2024</h3>
+            <p>Get ready for a night of elegance at our 'Whiskers & Whinnies Gala,' where we celebrate the bond between humans and animals. All proceeds support our rescue efforts.</p>
+            <button onclick="showPopup('Whiskers & Woofs Gala', 'An enchanting evening dedicated to supporting animal rescue and welfare. Join us for a night to remember.')">View Details</button>
+        </div>
+
+        <!-- Card 6 -->
+        <div class="product-card">
+            <img src="img/image9.jpg" alt="Event 6">
+            <h3>Meow Monday Adoption Special - 4th March 2024</h3>
+            <p>Make your Mondays purr-fect by joining our 'Meow Monday Adoption Special.' Find adorable feline friends looking for their forever homes with special adoption deals.</p>
+            <button onclick="showPopup('Meow Monday Adoption Special', 'Start your week on a positive note by welcoming a new feline friend into your home. Special adoption offers await!')">View Details</button>
+        </div>
+
+    </div>
+
+    <!-- Footer Section -->
+    <footer>
+        <div class="footer-container">
+            <div class="text-center">
+                <!-- Copyright information -->
+                <p>&copy; 2024 Compassionate Critters Animal Rescue.</p>
+            </div>
+        </div>
+    </footer>
+</body>
+</html>
